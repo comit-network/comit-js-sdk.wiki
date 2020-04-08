@@ -2,8 +2,8 @@
 
 To generate automated documentation for the SDK, you can choose from the following `yarn` commands:
 
-- `yarn docs`: Generates the documentation in HTML. Easy on the eyes, mostly useful for local development. `open docs/index.html` to preview.
-- `yarn docs:md`: Generates the documentation in Markdown. We use this format to update the `comit.network` website.
+- **`yarn docs`**: Generates the documentation in HTML. Easy on the eyes, mostly useful for local development. `open docs/index.html` to preview.
+- **`yarn docs:md`**: Generates the documentation in Markdown. We use this format to update the `comit.network` website.
 
 After you run either command, a `docs\` directory is generated which contains the generated files (either `html` or `md`.)
 
