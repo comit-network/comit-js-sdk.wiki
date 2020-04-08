@@ -9,4 +9,6 @@ After you run either command, a `docs\` directory is generated which contains th
 
 ## Updating the Website Documentation
 
-To update the website, you should use [`yarn run build:sdk`](https://github.com/comit-network/comit.network/blob/master/package.json#L10) in the [`comit.network` repo](https://github.com/comit-network/comit.network). The `yarn run docs:md` command generates the automated markdown documentation, but the website still needs to do some transformations in order to update. `yarn run build:sdk` does that in a single step. You can then commit and push the generated changes, which will be automatically published once it's merged to `master`.
+To update the website, you should use [`yarn run build:sdk`](https://github.com/comit-network/comit.network/blob/master/package.json#L10) in the [`comit.network` repo](https://github.com/comit-network/comit.network). 
+
+The `yarn run docs:md` command generates the automated markdown documentation, but the website needs to process the files before it's ready for publishing. The `yarn run build:sdk` command does this processing in a single step. You can then commit and push the generated changes, which will be automatically published once it's merged to `master`.
